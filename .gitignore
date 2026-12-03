@@ -1,10 +1,16 @@
 
+.DS_Store
+
 # Dependencies
 node_modules/
 
 # Next.js
 .next/
 out/
+# ...
+.next
+next-env.d.ts
+dist
 
 # Build outputs
 build/
@@ -23,10 +29,6 @@ pnpm-debug.log*
 
 # Testing
 coverage/
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
 
 # Deployment
 .vercel/
